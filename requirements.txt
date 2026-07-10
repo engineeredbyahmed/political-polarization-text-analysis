@@ -1,0 +1,11 @@
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.8
+scikit-learn>=1.4
+networkx>=3.2
+python-louvain>=0.16
+gensim>=4.3
+spacy>=3.7
+nrclex>=3.0
+jupyter>=1.0
+notebook>=7.0
