@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://raw.githubusercontent.com/engineeredbyahmed/engineeredbyahmed/main/Election.png"><img src="https://raw.githubusercontent.com/engineeredbyahmed/engineeredbyahmed/main/Election.png" alt="Political discourse in the 2024 US election" width="580"></a>
+</p>
+
 <h1 align="center">
 Political Polarization Text Analysis
 </h1>
